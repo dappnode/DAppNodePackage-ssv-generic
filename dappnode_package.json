@@ -51,7 +51,7 @@
     {
       "arg": "OPERATOR_UPSTREAM_VERSION",
       "repo": "ssvlabs/ssv",
-      "version": "v3.0.0-unstable.0"
+      "version": "v3.0.0-unstable.1"
     },
     {
       "arg": "DKG_UPSTREAM_VERSION",
